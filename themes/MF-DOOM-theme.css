@@ -1,0 +1,141 @@
+/* ============================================================
+   MF DOOM - branco, preto, vermelho e amarelo
+   Cantos arredondados, transparencias e animacoes suaves.
+   ============================================================ */
+
+:root {
+  --theme-rgb-background-color: 244, 241, 232;
+  --theme-rgb-text-color: 18, 18, 18;
+  --mf-preto: #121212;
+  --mf-branco: #f4f1e8;
+  --mf-vermelho: #c21f2e;
+  --mf-amarelo: #e8b923;
+}
+
+body {
+  background: rgba(244, 241, 232, 0.96);
+  color: #121212;
+  font-family: "Georgia", serif;
+}
+
+#root {
+  background: rgba(244, 241, 232, 0.92);
+}
+
+/* ---------- barra superior ---------- */
+div.title-bar {
+  background: rgba(18, 16, 16, 0.92);
+  border-radius: 0 0 16px 16px;
+  transition: background 0.3s ease;
+}
+
+div.title-bar__brand {
+  color: #e8b923;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+div.title-bar__search {
+  border-radius: 14px;
+  background: rgba(244, 241, 232, 0.12);
+  transition: box-shadow 0.25s ease, background 0.25s ease;
+}
+
+div.title-bar__search:hover {
+  background: rgba(244, 241, 232, 0.18);
+  box-shadow: 0 0 12px rgba(232, 185, 35, 0.5);
+}
+
+button.navigation-arrows__button {
+  border-radius: 50%;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button.navigation-arrows__button:hover {
+  background: rgba(232, 185, 35, 0.25);
+  transform: scale(1.1);
+}
+
+button.title-bar__big-picture {
+  border-radius: 12px;
+  transition: background 0.2s ease;
+}
+
+button.title-bar__big-picture:hover {
+  background: rgba(194, 31, 46, 0.3);
+}
+
+/* ---------- barra lateral ---------- */
+aside.sidebar {
+  background: rgba(18, 16, 16, 0.9);
+  border-radius: 18px;
+  margin: 10px;
+  border: 1px solid rgba(232, 185, 35, 0.35);
+  transition: background 0.3s ease, border-radius 0.3s ease;
+}
+
+div.sidebar__container {
+  border-radius: 16px;
+}
+
+div.sidebar-profile {
+  border-radius: 14px;
+  background: rgba(232, 185, 35, 0.08);
+  transition: background 0.2s ease;
+}
+
+div.sidebar-profile:hover {
+  background: rgba(232, 185, 35, 0.16);
+}
+
+button.sidebar__menu-item-button {
+  border-radius: 12px;
+  color: #f4f1e8;
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+
+button.sidebar__menu-item-button:hover {
+  background: rgba(226, 31, 46, 0.25);
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* ---------- botoes e links ---------- */
+button {
+  border-radius: 14px;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #e8b923;
+  color: #121212;
+  transform: scale(1.03);
+}
+
+a {
+  color: #c21f2e;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #e8b923;
+}
+
+/* ---------- avisos ---------- */
+div.toast__message-container {
+  border-radius: 14px;
+  background: rgba(226, 31, 46, 0.92);
+  color: #fff8e1;
+  animation: mfdoom-pulso 2.4s ease-in-out infinite;
+}
+
+@keyframes mfdoom-pulso {
+  0% { opacity: 0.92; transform: translateY(0px); }
+  50% { opacity: 1; transform: translateY(-3px); }
+  100% { opacity: 0.92; transform: translateY(0px); }
+}
+
+::selection {
+  background: rgba(232, 185, 35, 0.45);
+  color: #121212;
+}
